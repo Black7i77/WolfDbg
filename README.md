@@ -53,4 +53,4 @@ This is an early, functional **static inspection** release. A successful local G
 
 ## Licensing
 
-MIT — see [LICENSE](LICENSE).
+Original code and documentation are [source-available under the WolfDbg Non-Commercial Licence 1.0](LICENSE). Free personal and educational use, modification and sharing are permitted for non-commercial purposes with attribution. Commercial use, including resale and internal business use, requires prior written permission. Third-party terms and earlier grants remain in force. [Previous licence](https://github.com/Black7i77/WolfDbg/blob/588e50a09983fa5fed774e88361f867946bee07c/LICENSE).
